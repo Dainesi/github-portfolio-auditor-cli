@@ -1,0 +1,17 @@
+# Generated reports and secrets
+report.md
+auditoria_*.md
+audit_*.md
+.env
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
